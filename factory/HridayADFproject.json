@@ -1,0 +1,15 @@
+{
+	"name": "HridayADFproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true
+		}
+	},
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "ea915394-58f3-4982-b8d1-f6c43472101e",
+		"tenantId": "2b68f82c-168d-419d-8ba4-75bda95922ec"
+	}
+}

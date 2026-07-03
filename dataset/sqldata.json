@@ -1,0 +1,13 @@
+{
+	"name": "sqldata",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "adfprojectsql",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "AzureSqlTable",
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}

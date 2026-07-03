@@ -1,0 +1,17 @@
+{
+	"name": "FileServer1",
+	"type": "Microsoft.DataFactory/factories/linkedservices",
+	"properties": {
+		"annotations": [],
+		"type": "FileServer",
+		"typeProperties": {
+			"host": "C:\\hridaypatel",
+			"userId": "laptop-fc89h0co\\admin",
+			"encryptedCredential": "eyJDcmVkZW50aWFsSWQiOiIyNzI1YTUyNy1kNDVlLTQ5N2EtYThlZS1jN2VhOTU3YjRjY2UiLCJWZXJzaW9uIjoiMi4wIiwiQ2xhc3NUeXBlIjoiTWljcm9zb2Z0LkRhdGFQcm94eS5Db3JlLkludGVyU2VydmljZURhdGFDb250cmFjdC5DcmVkZW50aWFsU1UwNkNZMTQifQ=="
+		},
+		"connectVia": {
+			"referenceName": "hridayspc",
+			"type": "IntegrationRuntimeReference"
+		}
+	}
+}

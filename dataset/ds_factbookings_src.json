@@ -1,0 +1,22 @@
+{
+	"name": "ds_factbookings_src",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "adfhrdiaystorageaccount",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "Parquet",
+		"typeProperties": {
+			"location": {
+				"type": "AzureBlobFSLocation",
+				"fileName": "factbooking.parquet",
+				"folderPath": "sql",
+				"fileSystem": "bronze"
+			},
+			"compressionCodec": "snappy"
+		},
+		"schema": []
+	},
+	"type": "Microsoft.DataFactory/factories/datasets"
+}
